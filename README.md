@@ -26,7 +26,7 @@ Microsoft Excel, cross-sheet formulas, percentage and variance calculations, ass
 ## Files
 
 - `Siemens Financial Model.xlsx` — full workbook with eight worksheets.
-- `dashboard.png` — optional screenshot of the management dashboard (add when available).
+- `dashboard.png`
 
 ## Data source and important notes
 
